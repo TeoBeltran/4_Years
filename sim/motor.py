@@ -26,7 +26,11 @@ def clamp(x, a, b):
 
 
 class Juego:
-    def __init__(self, seed=0, perfil=None, promesas=None):
+    TODOS = {"eventos", "crisis", "congreso", "elecciones", "derrotas"}
+
+    def __init__(self, seed=0, perfil=None, promesas=None, sistemas=None):
+        """sistemas: subconjunto de TODOS a activar (None = todos). Con set() queda solo la Etapa 3: formulas."""
+        self.sistemas = self.TODOS if sistemas is None else set(sistemas)
         self.rng = random.Random(seed)
         self.turno = 1
         self.s = {k: float(v["inicial"]) for k, v in STATS.items()}
@@ -268,7 +272,7 @@ class Juego:
             if e["hasta"] is None or e["hasta"] > t: nueva.append(e)
         self.cola = nueva
         # 2. eventos aleatorios
-        for ev in R["eventos_sim"]:
+        for ev in (R["eventos_sim"] if "eventos" in self.sistemas else []):
             cond = ev.get("condicion")
             if cond:
                 v = self.s[cond["stat"]]
@@ -276,7 +280,7 @@ class Juego:
             if self.rng.random() < ev["prob"]:
                 self.log.append((t, "evento", ev["id"]))
                 for k, v in ev["efectos"].items(): self.s[k] += v
-        if self.rng.random() < self.s["corrupcion"] / R["corrupcion"]["prob_escandalo_divisor"]:
+        if "eventos" in self.sistemas and self.rng.random() < self.s["corrupcion"] / R["corrupcion"]["prob_escandalo_divisor"]:
             self.escandalo_turno = t
             self.s["popularidad"] -= 6; self.cp -= 2
             for b in self.bloques: b["relacion"] -= 6
@@ -319,20 +323,20 @@ class Juego:
         self.s["popularidad"] += (obj - self.s["popularidad"]) * pop["velocidad"]
         # 8. crisis
         h = R["crisis"]["hiperinflacion"]
-        if not self.hiper and self.s["inflacion"] >= h["entra"]: self.hiper = True; self.hiper_ok = 0
+        if "crisis" in self.sistemas and not self.hiper and self.s["inflacion"] >= h["entra"]: self.hiper = True; self.hiper_ok = 0
         if self.hiper:
             self.s["popularidad"] += h["popularidad_por_turno"]; self.s["pobreza"] += h["pobreza_por_turno"]
             self.hiper_ok = self.hiper_ok + 1 if self.s["inflacion"] < h["sale"] else 0
             if self.hiper_ok >= h["turnos_para_salir"]: self.hiper = False
         df = R["crisis"]["default"]
-        if not self.default and self.s["reservas"] <= df["entra_reservas"]:
+        if "crisis" in self.sistemas and not self.default and self.s["reservas"] <= df["entra_reservas"]:
             self.default = True; self.default_ok = 0; self.s["popularidad"] += df["popularidad_al_entrar"]
         if self.default:
             self.default_ok = self.default_ok + 1 if self.s["reservas"] >= df["sale_reservas"] else 0
             if self.default_ok >= df["turnos_para_salir"]: self.default = False
         # 9. bloques: deriva, coaliciones, DNU
         c = R["congreso"]
-        for b in self.bloques:
+        for b in (self.bloques if "congreso" in self.sistemas else []):
             antes = getattr(self, "estados_inicio", {}).get(b["id"], self.estado_bloque(b))
             b["relacion"] += (b["relacion_base"] - b["relacion"]) * c["deriva_base"]
             b["relacion"] += (self.s["popularidad"] - 50) * c["deriva_popularidad"]
@@ -344,7 +348,7 @@ class Juego:
             despues = self.estado_bloque(b)
             if {antes, despues} == {"favor", "contra"}:   # nunca salta dos estados
                 b["relacion"] = c["umbral_en_contra"] if despues == "contra" else c["umbral_a_favor"] - 0.01
-        self._revisar_dnu()
+        if "congreso" in self.sistemas: self._revisar_dnu()
         # 10. limites
         for k, d in STATS.items(): self.s[k] = clamp(self.s[k], d["min"], d["max"])
         # 11. capital politico
@@ -352,12 +356,12 @@ class Juego:
         if self.perfil == "negociador": regen -= 1
         self.cp = clamp(self.cp + regen, 0, R["capital_politico"]["maximo"])
         # 12. elecciones
-        if t == R["mandato"]["elecciones_turno"]: self.resultado_eleccion = self._elecciones()
+        if "elecciones" in self.sistemas and t == R["mandato"]["elecciones_turno"]: self.resultado_eleccion = self._elecciones()
         if t == R["mandato"]["asuncion_congreso_turno"] and self.resultado_eleccion:
             for b in self.bloques:
                 b["diputados"], b["senadores"] = self.resultado_eleccion[b["id"]]
         # 13. derrotas
-        self._derrotas()
+        if "derrotas" in self.sistemas: self._derrotas()
         self.turno += 1
 
     def _revisar_dnu(self):

@@ -1,0 +1,773 @@
+{
+ "_doc": "Generado por sim/referencia_etapa3.py. No editar a mano.",
+ "turnos": [
+  {
+   "turno": 1,
+   "stats": {
+    "popularidad": 54.6605555456,
+    "dinero": 28.325,
+    "inflacion": 4.224,
+    "educacion": 49.88,
+    "seguridad": 44.88,
+    "salud": 49.88,
+    "desempleo": 7.50224,
+    "pobreza": 39.8916928,
+    "reservas": 21.9,
+    "corrupcion": 29.95
+   },
+   "capital_politico": 12
+  },
+  {
+   "turno": 2,
+   "stats": {
+    "popularidad": 54.332532566016,
+    "dinero": 26.69077057792,
+    "inflacion": 3.98112,
+    "educacion": 49.760000000000005,
+    "seguridad": 44.760000000000005,
+    "salud": 49.760000000000005,
+    "desempleo": 7.5021504,
+    "pobreza": 39.749292544,
+    "reservas": 21.799999999999997,
+    "corrupcion": 29.9
+   },
+   "capital_politico": 16
+  },
+  {
+   "turno": 3,
+   "stats": {
+    "popularidad": 54.0053267298304,
+    "dinero": 25.092995982422014,
+    "inflacion": 3.7673856000000003,
+    "educacion": 49.64000000000001,
+    "seguridad": 44.64000000000001,
+    "salud": 49.64000000000001,
+    "desempleo": 7.502064384,
+    "pobreza": 39.58065673216,
+    "reservas": 21.699999999999996,
+    "corrupcion": 29.849999999999998
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 4,
+   "stats": {
+    "popularidad": 53.670547901382655,
+    "dinero": 23.527303825209508,
+    "inflacion": 3.5792993280000003,
+    "educacion": 49.52000000000001,
+    "seguridad": 44.52000000000001,
+    "salud": 49.52000000000001,
+    "desempleo": 7.50198180864,
+    "pobreza": 39.392398692352,
+    "reservas": 21.599999999999994,
+    "corrupcion": 29.799999999999997
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 5,
+   "stats": {
+    "popularidad": 53.32165474247383,
+    "dinero": 21.98984630410601,
+    "inflacion": 3.41378340864,
+    "educacion": 49.40000000000001,
+    "seguridad": 44.40000000000001,
+    "salud": 49.40000000000001,
+    "desempleo": 7.5019025362944,
+    "pobreza": 39.19006098123981,
+    "reservas": 21.499999999999993,
+    "corrupcion": 29.749999999999996
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 6,
+   "stats": {
+    "popularidad": 52.95364406088406,
+    "dinero": 20.47723725873245,
+    "inflacion": 3.2681293996032,
+    "educacion": 49.280000000000015,
+    "seguridad": 44.280000000000015,
+    "salud": 49.280000000000015,
+    "desempleo": 7.5018264348426245,
+    "pobreza": 38.9782660492519,
+    "reservas": 19.39999999999999,
+    "corrupcion": 29.699999999999996
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 7,
+   "stats": {
+    "popularidad": 52.5627871133461,
+    "dinero": 18.98649677895351,
+    "inflacion": 3.1399538716508157,
+    "educacion": 49.16000000000002,
+    "seguridad": 44.16000000000002,
+    "salud": 49.16000000000002,
+    "desempleo": 7.501753377448919,
+    "pobreza": 38.76084705201616,
+    "reservas": 19.29999999999999,
+    "corrupcion": 29.649999999999995
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 8,
+   "stats": {
+    "popularidad": 52.146406145618656,
+    "dinero": 17.5150024598306,
+    "inflacion": 3.027159407052718,
+    "educacion": 49.04000000000002,
+    "seguridad": 44.04000000000002,
+    "salud": 49.04000000000002,
+    "desempleo": 7.501683242350962,
+    "pobreza": 38.54096133257826,
+    "reservas": 19.19999999999999,
+    "corrupcion": 29.599999999999994
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 9,
+   "stats": {
+    "popularidad": 51.70268538205802,
+    "dinero": 16.060446505560535,
+    "inflacion": 2.927900278206392,
+    "educacion": 48.92000000000002,
+    "seguridad": 43.92000000000002,
+    "salud": 48.92000000000002,
+    "desempleo": 7.5016159126569235,
+    "pobreza": 38.32118878445516,
+    "reservas": 19.099999999999987,
+    "corrupcion": 29.549999999999994
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 10,
+   "stats": {
+    "popularidad": 51.23051148093174,
+    "dinero": 14.62079798057253,
+    "inflacion": 2.840552244821625,
+    "educacion": 48.800000000000026,
+    "seguridad": 43.800000000000026,
+    "salud": 48.800000000000026,
+    "desempleo": 7.501551276150646,
+    "pobreza": 38.10361702992543,
+    "reservas": 18.999999999999986,
+    "corrupcion": 29.499999999999993
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 11,
+   "stats": {
+    "popularidad": 50.729339166442955,
+    "dinero": 13.194269590168377,
+    "inflacion": 2.76368597544303,
+    "educacion": 48.68000000000003,
+    "seguridad": 43.68000000000003,
+    "salud": 48.68000000000003,
+    "desempleo": 7.501489225104621,
+    "pobreza": 37.88991510622193,
+    "reservas": 18.899999999999984,
+    "corrupcion": 29.449999999999992
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 12,
+   "stats": {
+    "popularidad": 50.199078348615394,
+    "dinero": 11.779288447197947,
+    "inflacion": 2.6960436583898666,
+    "educacion": 48.56000000000003,
+    "seguridad": 43.56000000000003,
+    "salud": 48.56000000000003,
+    "desempleo": 7.501429656100436,
+    "pobreza": 37.68139714033284,
+    "reservas": 18.799999999999983,
+    "corrupcion": 29.39999999999999
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 13,
+   "stats": {
+    "popularidad": 49.63999956047906,
+    "dinero": 10.37447034647802,
+    "inflacion": 2.6365184193830826,
+    "educacion": 48.44000000000003,
+    "seguridad": 43.44000000000003,
+    "salud": 48.44000000000003,
+    "desempleo": 7.501372469856419,
+    "pobreza": 37.47907730730041,
+    "reservas": 18.69999999999998,
+    "corrupcion": 29.34999999999999
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 14,
+   "stats": {
+    "popularidad": 49.17265498937601,
+    "dinero": 8.978597126052886,
+    "inflacion": 2.584136209057113,
+    "educacion": 48.320000000000036,
+    "seguridad": 43.320000000000036,
+    "salud": 48.320000000000036,
+    "desempleo": 7.501317571062162,
+    "pobreza": 37.283717204037885,
+    "reservas": 18.59999999999998,
+    "corrupcion": 29.29999999999999
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 15,
+   "stats": {
+    "popularidad": 48.78341276519998,
+    "dinero": 7.590596744899575,
+    "inflacion": 2.5380398639702593,
+    "educacion": 48.20000000000004,
+    "seguridad": 43.20000000000004,
+    "salud": 48.20000000000004,
+    "desempleo": 7.501264868219676,
+    "pobreza": 37.09586662795998,
+    "reservas": 18.49999999999998,
+    "corrupcion": 29.24999999999999
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 16,
+   "stats": {
+    "popularidad": 48.4605305012575,
+    "dinero": 6.209525751124971,
+    "inflacion": 2.497475080293828,
+    "educacion": 48.08000000000004,
+    "seguridad": 43.08000000000004,
+    "salud": 48.08000000000004,
+    "desempleo": 7.501214273490889,
+    "pobreza": 36.9158986246738,
+    "reservas": 18.399999999999977,
+    "corrupcion": 29.19999999999999
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 17,
+   "stats": {
+    "popularidad": 48.193903010357076,
+    "dinero": 4.834553853813659,
+    "inflacion": 2.4617780706585686,
+    "educacion": 47.96000000000004,
+    "seguridad": 42.96000000000004,
+    "salud": 47.96000000000004,
+    "desempleo": 7.501165702551253,
+    "pobreza": 36.74403955944196,
+    "reservas": 18.299999999999976,
+    "corrupcion": 29.149999999999988
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 18,
+   "stats": {
+    "popularidad": 47.97484296911094,
+    "dinero": 3.4649503461038975,
+    "inflacion": 2.4303647021795403,
+    "educacion": 47.840000000000046,
+    "seguridad": 42.840000000000046,
+    "salud": 47.840000000000046,
+    "desempleo": 7.501119074449203,
+    "pobreza": 36.580394871204106,
+    "reservas": 16.199999999999974,
+    "corrupcion": 29.099999999999987
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 19,
+   "stats": {
+    "popularidad": 47.795890287072346,
+    "dinero": 2.1000721573578875,
+    "inflacion": 2.4027209379179952,
+    "educacion": 47.72000000000005,
+    "seguridad": 42.72000000000005,
+    "salud": 47.72000000000005,
+    "desempleo": 7.5010743114712355,
+    "pobreza": 36.42497108395789,
+    "reservas": 16.099999999999973,
+    "corrupcion": 29.049999999999986
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 20,
+   "stats": {
+    "popularidad": 47.650646478783216,
+    "dinero": 0.7393533389468132,
+    "inflacion": 2.3783944253678357,
+    "educacion": 47.60000000000005,
+    "seguridad": 42.60000000000005,
+    "salud": 47.60000000000005,
+    "desempleo": 7.501031339012386,
+    "pobreza": 36.27769457678749,
+    "reservas": 15.999999999999973,
+    "corrupcion": 28.999999999999986
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 21,
+   "stats": {
+    "popularidad": 47.52816860466824,
+    "dinero": 0,
+    "inflacion": 2.371811994844642,
+    "educacion": 47.480000000000054,
+    "seguridad": 42.480000000000054,
+    "salud": 47.480000000000054,
+    "desempleo": 7.500990085451891,
+    "pobreza": 36.14103673199137,
+    "reservas": 15.899999999999974,
+    "corrupcion": 28.949999999999985
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 22,
+   "stats": {
+    "popularidad": 47.412973205093365,
+    "dinero": 0,
+    "inflacion": 2.3985648541648983,
+    "educacion": 47.360000000000056,
+    "seguridad": 42.360000000000056,
+    "salud": 47.360000000000056,
+    "desempleo": 7.500950482033815,
+    "pobreza": 36.02001526560914,
+    "reservas": 15.799999999999974,
+    "corrupcion": 28.899999999999984
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 23,
+   "stats": {
+    "popularidad": 47.29265176100621,
+    "dinero": 0,
+    "inflacion": 2.4547488010947385,
+    "educacion": 47.24000000000006,
+    "seguridad": 42.24000000000006,
+    "salud": 47.24000000000006,
+    "desempleo": 7.500912462752463,
+    "pobreza": 35.918559328883376,
+    "reservas": 15.699999999999974,
+    "corrupcion": 28.849999999999984
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 24,
+   "stats": {
+    "popularidad": 47.157338111300106,
+    "dinero": 0,
+    "inflacion": 2.537034097903137,
+    "educacion": 47.12000000000006,
+    "seguridad": 42.12000000000006,
+    "salud": 47.12000000000006,
+    "desempleo": 7.500875964242364,
+    "pobreza": 35.83969769951274,
+    "reservas": 15.599999999999975,
+    "corrupcion": 28.799999999999983
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 25,
+   "stats": {
+    "popularidad": 46.999261285353384,
+    "dinero": 0,
+    "inflacion": 2.6425845487755995,
+    "educacion": 47.000000000000064,
+    "seguridad": 42.000000000000064,
+    "salud": 47.000000000000064,
+    "desempleo": 7.500840925672669,
+    "pobreza": 35.785717675216944,
+    "reservas": 15.499999999999975,
+    "corrupcion": 28.749999999999982
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 26,
+   "stats": {
+    "popularidad": 46.81237056221459,
+    "dinero": 0,
+    "inflacion": 2.7689880645843457,
+    "educacion": 46.88000000000007,
+    "seguridad": 41.88000000000007,
+    "salud": 46.88000000000007,
+    "desempleo": 7.500807288645762,
+    "pobreza": 35.758299035203926,
+    "reservas": 15.399999999999975,
+    "corrupcion": 28.69999999999998
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 27,
+   "stats": {
+    "popularidad": 46.59748376268145,
+    "dinero": 0,
+    "inflacion": 2.8993721860656056,
+    "educacion": 46.76000000000007,
+    "seguridad": 41.76000000000007,
+    "salud": 46.76000000000007,
+    "desempleo": 7.500774997099932,
+    "pobreza": 35.75601761678715,
+    "reservas": 15.299999999999976,
+    "corrupcion": 28.64999999999998
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 28,
+   "stats": {
+    "popularidad": 46.36191569250233,
+    "dinero": 0,
+    "inflacion": 3.016007891960859,
+    "educacion": 46.64000000000007,
+    "seguridad": 41.64000000000007,
+    "salud": 46.64000000000007,
+    "desempleo": 7.500743997215935,
+    "pobreza": 35.7744428760952,
+    "reservas": 15.199999999999976,
+    "corrupcion": 28.59999999999998
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 29,
+   "stats": {
+    "popularidad": 46.11157193202417,
+    "dinero": 0,
+    "inflacion": 3.120868625270322,
+    "educacion": 46.520000000000074,
+    "seguridad": 41.520000000000074,
+    "salud": 46.520000000000074,
+    "desempleo": 7.500714237327298,
+    "pobreza": 35.80984603253444,
+    "reservas": 15.099999999999977,
+    "corrupcion": 28.54999999999998
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 30,
+   "stats": {
+    "popularidad": 45.85122886187921,
+    "dinero": 0,
+    "inflacion": 3.2155426758958265,
+    "educacion": 46.40000000000008,
+    "seguridad": 41.40000000000008,
+    "salud": 46.40000000000008,
+    "desempleo": 7.5006856678342055,
+    "pobreza": 35.859076141029455,
+    "reservas": 11.999999999999977,
+    "corrupcion": 28.49999999999998
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 31,
+   "stats": {
+    "popularidad": 45.58476200615628,
+    "dinero": 0,
+    "inflacion": 3.301297103089058,
+    "educacion": 46.28000000000008,
+    "seguridad": 41.28000000000008,
+    "salud": 46.28000000000008,
+    "desempleo": 7.500658241120838,
+    "pobreza": 35.919457328825274,
+    "reservas": 11.899999999999977,
+    "corrupcion": 28.449999999999978
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 32,
+   "stats": {
+    "popularidad": 45.31533186724443,
+    "dinero": 0,
+    "inflacion": 3.379131054195967,
+    "educacion": 46.16000000000008,
+    "seguridad": 41.16000000000008,
+    "salud": 46.16000000000008,
+    "desempleo": 7.500631911476004,
+    "pobreza": 35.98870363743487,
+    "reservas": 11.799999999999978,
+    "corrupcion": 28.399999999999977
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 33,
+   "stats": {
+    "popularidad": 45.045534851177614,
+    "dinero": 0,
+    "inflacion": 3.449820194023607,
+    "educacion": 46.040000000000084,
+    "seguridad": 41.040000000000084,
+    "salud": 46.040000000000084,
+    "desempleo": 7.500606635016964,
+    "pobreza": 36.06484849679027,
+    "reservas": 11.699999999999978,
+    "corrupcion": 28.349999999999977
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 34,
+   "stats": {
+    "popularidad": 44.77750590727709,
+    "dinero": 0,
+    "inflacion": 3.5140070543496984,
+    "educacion": 45.92000000000009,
+    "seguridad": 40.92000000000009,
+    "salud": 45.92000000000009,
+    "desempleo": 7.500582369616286,
+    "pobreza": 36.14619574296655,
+    "reservas": 11.599999999999978,
+    "corrupcion": 28.299999999999976
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 35,
+   "stats": {
+    "popularidad": 44.512980760066284,
+    "dinero": 0,
+    "inflacion": 3.572283146027199,
+    "educacion": 45.80000000000009,
+    "seguridad": 40.80000000000009,
+    "salud": 45.80000000000009,
+    "desempleo": 7.500559074831634,
+    "pobreza": 36.231289006209806,
+    "reservas": 11.499999999999979,
+    "corrupcion": 28.249999999999975
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 36,
+   "stats": {
+    "popularidad": 44.25335160226441,
+    "dinero": 0,
+    "inflacion": 3.6251901068498205,
+    "educacion": 45.68000000000009,
+    "seguridad": 40.68000000000009,
+    "salud": 45.68000000000009,
+    "desempleo": 7.500536711838369,
+    "pobreza": 36.3188837499392,
+    "reservas": 11.399999999999979,
+    "corrupcion": 28.199999999999974
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 37,
+   "stats": {
+    "popularidad": 43.99971652251398,
+    "dinero": 0,
+    "inflacion": 3.673221918626059,
+    "educacion": 45.560000000000095,
+    "seguridad": 40.560000000000095,
+    "salud": 45.560000000000095,
+    "desempleo": 7.500515243364834,
+    "pobreza": 36.40792193682603,
+    "reservas": 11.29999999999998,
+    "corrupcion": 28.149999999999974
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 38,
+   "stats": {
+    "popularidad": 43.7529230388304,
+    "dinero": 0,
+    "inflacion": 3.7168278430294377,
+    "educacion": 45.4400000000001,
+    "seguridad": 40.4400000000001,
+    "salud": 45.4400000000001,
+    "desempleo": 7.5004946336302405,
+    "pobreza": 36.49750923828876,
+    "reservas": 11.19999999999998,
+    "corrupcion": 28.099999999999973
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 39,
+   "stats": {
+    "popularidad": 43.5136061665424,
+    "dinero": 0,
+    "inflacion": 3.7564158086028354,
+    "educacion": 45.3200000000001,
+    "seguridad": 40.3200000000001,
+    "salud": 45.3200000000001,
+    "desempleo": 7.500474848285031,
+    "pobreza": 36.58689466333396,
+    "reservas": 11.09999999999998,
+    "corrupcion": 28.049999999999972
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 40,
+   "stats": {
+    "popularidad": 43.28222147790244,
+    "dinero": 0,
+    "inflacion": 3.7923560470332864,
+    "educacion": 45.2000000000001,
+    "seguridad": 40.2000000000001,
+    "salud": 45.2000000000001,
+    "desempleo": 7.50045585435363,
+    "pobreza": 36.675452457067536,
+    "reservas": 10.99999999999998,
+    "corrupcion": 27.99999999999997
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 41,
+   "stats": {
+    "popularidad": 43.05907368832983,
+    "dinero": 0,
+    "inflacion": 3.824984636626257,
+    "educacion": 45.080000000000105,
+    "seguridad": 40.080000000000105,
+    "salud": 45.080000000000105,
+    "desempleo": 7.500437620179485,
+    "pobreza": 36.76266607096989,
+    "reservas": 10.89999999999998,
+    "corrupcion": 27.94999999999997
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 42,
+   "stats": {
+    "popularidad": 42.84434134890214,
+    "dinero": 0,
+    "inflacion": 3.8546066812753113,
+    "educacion": 44.96000000000011,
+    "seguridad": 39.96000000000011,
+    "salud": 44.96000000000011,
+    "desempleo": 7.500420115372306,
+    "pobreza": 36.848113975041436,
+    "reservas": 7.799999999999981,
+    "corrupcion": 27.89999999999997
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 43,
+   "stats": {
+    "popularidad": 42.63809814649807,
+    "dinero": 0,
+    "inflacion": 3.881499175980571,
+    "educacion": 44.84000000000011,
+    "seguridad": 39.84000000000011,
+    "salud": 44.84000000000011,
+    "desempleo": 7.500403310757413,
+    "pobreza": 36.93145710930159,
+    "reservas": 7.6999999999999815,
+    "corrupcion": 27.84999999999997
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 44,
+   "stats": {
+    "popularidad": 42.44033124705074,
+    "dinero": 0,
+    "inflacion": 3.9059135988654097,
+    "educacion": 44.72000000000011,
+    "seguridad": 39.72000000000011,
+    "salud": 44.72000000000011,
+    "desempleo": 7.5003871783271165,
+    "pobreza": 37.01242779535703,
+    "reservas": 7.599999999999982,
+    "corrupcion": 27.79999999999997
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 45,
+   "stats": {
+    "popularidad": 42.25095706139536,
+    "dinero": 0,
+    "inflacion": 3.928078261274654,
+    "educacion": 44.600000000000115,
+    "seguridad": 39.600000000000115,
+    "salud": 44.600000000000115,
+    "desempleo": 7.500371691194032,
+    "pobreza": 37.09081994865609,
+    "reservas": 7.499999999999982,
+    "corrupcion": 27.749999999999968
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 46,
+   "stats": {
+    "popularidad": 42.06983476537472,
+    "dinero": 0,
+    "inflacion": 3.9482004412524674,
+    "educacion": 44.48000000000012,
+    "seguridad": 39.48000000000012,
+    "salud": 44.48000000000012,
+    "desempleo": 7.500356823546271,
+    "pobreza": 37.16648044924959,
+    "reservas": 7.399999999999983,
+    "corrupcion": 27.699999999999967
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 47,
+   "stats": {
+    "popularidad": 41.896777864760324,
+    "dinero": 0,
+    "inflacion": 3.966468320985041,
+    "educacion": 44.36000000000012,
+    "seguridad": 39.36000000000012,
+    "salud": 44.36000000000012,
+    "desempleo": 7.500342550604421,
+    "pobreza": 37.23930154387552,
+    "reservas": 7.299999999999983,
+    "corrupcion": 27.649999999999967
+   },
+   "capital_politico": 20
+  },
+  {
+   "turno": 48,
+   "stats": {
+    "popularidad": 41.73156405975902,
+    "dinero": 0,
+    "inflacion": 3.9830527459512863,
+    "educacion": 44.24000000000012,
+    "seguridad": 39.24000000000012,
+    "salud": 44.24000000000012,
+    "desempleo": 7.500328848580244,
+    "pobreza": 37.30921416548254,
+    "reservas": 7.199999999999983,
+    "corrupcion": 27.599999999999966
+   },
+   "capital_politico": 20
+  }
+ ]
+}

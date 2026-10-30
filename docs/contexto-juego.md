@@ -1,5 +1,5 @@
 # PRESIDENTE / DIPUTADOS — Contexto del juego
-**Versión:** 2.1 (Etapa 0 propuesta y Etapa 1 simulada; Etapa 2 en Godot)
+**Versión:** 2.2 (Etapas 0 a 3 hechas)
 **Fecha:** octubre 2026
 **Motor:** Godot 4.7 (GDScript). Proyecto en `4_Years/4-years/`, simulador en `4_Years/sim/`.
 **Género:** estrategia política / gestión / cartas, ambientado en Argentina
@@ -39,6 +39,8 @@ El jugador es presidente de Argentina durante 4 años. Cada mes toma decisiones 
 - **Hito programado:** las elecciones legislativas de medio término son en el **turno 23** (octubre, año 2). La nueva composición del Congreso asume en el **turno 25** (diciembre, año 2). Se renueva la mitad de Diputados y un tercio del Senado. La popularidad acumulada influye en el resultado (§7.6).
 
 ## 4. Ciclo de turno (🟡 estructura acordada, detalles a ajustar)
+✅ Implementado en Godot (Etapa 3) como máquina de fases en `GameState`: INICIO → PLANIFICACIÓN (espera al jugador) → VOTACIÓN → EFECTOS → OPOSICIÓN → EVENTOS → ACTUALIZACIÓN → mes siguiente (o FIN DEL MANDATO). Por ahora solo ACTUALIZACIÓN hace algo: el resto son fases vacías que se llenan en las Etapas 4 a 8.
+
 1. **Inicio:** fecha, estadísticas, noticias, riesgos y próximos eventos.
 2. **Mano de cartas:** se muestran 3 cartas: 2 del mazo y 1 contextual. 🟡 E0: la contextual es una carta que mejora la estadística visible en peor estado. ❓ Posibilidad de guardar 1 carta para un turno posterior.
 3. **Acciones políticas:** 🟡 E0: **hasta 2 acciones por turno** (§8).
@@ -70,6 +72,8 @@ Popularidad, Dinero del Estado, Inflación, Educación, Seguridad, Salud públic
 | Corrupción | oculta | 0–100 | 30 | — | — |
 
 El país arranca "heredado": inflación y pobreza ya en Riesgo, seguridad al borde.
+
+**Inflación es simbólica (✅ decidido por el autor):** no encarece nada dentro del juego. Los costos de cartas, acciones y DNU, y los montos de Dinero del Estado, quedan siempre iguales sin importar la inflación. Es un indicador de cuánta inflación hubo, que pesa a través de sus relaciones con otras estadísticas (popularidad, pobreza, desempleo; §5.3), no a través de los precios.
 
 **Reservas (✅ secundaria):** son las reservas del Banco Central, distintas del Dinero del Estado. Se usan con cartas especiales (fondo de obras con reservas) y se recuperan con otras (FMI, cepo, baja de retenciones). ❓ Si se ven siempre o solo en un panel de detalle.
 
@@ -250,7 +254,7 @@ Actuá como diseñador de juegos y asesor indie. Reglas:
 9. No inventes decisiones: compará opciones y recomendá una.
 10. Trabajá por etapas, siguiendo `plan-desarrollo.md`.
 11. Al cerrar decisiones, indicá qué secciones de este documento hay que actualizar.
-12. Ya se programa (Etapa 2 en adelante). Las reglas viven en `4-years/data/*.json`; el simulador `sim/motor.py` es la referencia de las fórmulas que se portan a Godot en la Etapa 3. Si cambia una regla, actualizá el JSON, volvé a correr `sim/simular.py` y actualizá este documento.
+12. Ya se programa (Etapa 2 en adelante). Las fórmulas de fin de mes viven en `scripts/sistemas/economia.gd`, port 1:1 de `sim/motor.py`; el test `tests/test_etapa3.tscn` (F6) verifica que den idéntico a `tests/referencia_etapa3.json` (generada con `python sim/referencia_etapa3.py`). Las reglas viven en `4-years/data/*.json`; el simulador `sim/motor.py` es la referencia de las fórmulas que se portan a Godot en la Etapa 3. Si cambia una regla, actualizá el JSON, volvé a correr `sim/simular.py` y actualizá este documento.
 
 ## 18. Pendientes detectados en la simulación (Etapa 1)
 Ver `sim/INFORME_ETAPA_1.md`.

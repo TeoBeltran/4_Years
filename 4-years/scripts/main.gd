@@ -35,8 +35,10 @@ const TEXTO_MAYORIA := {"simple": "Mayoría simple", "absoluta": "Mayoría absol
 @onready var boton_finalizar: Button = %BotonFinalizar
 @onready var pantalla_fin: PanelContainer = %PantallaFin
 @onready var boton_nuevo: Button = %BotonNuevo
+@onready var label_estado: Label = $Margen/Columnas/BarraInferior/LabelEstado
+@onready var label_detalle_fin: Label = $PantallaFin/Caja/LabelDetalle
 
-var filas_stats: Dictionary = {}  # id -> {"valor": Label, "barra": ProgressBar}
+var filas_stats: Dictionary = {}  # id -> {"valor": Label, "delta": Label, "barra": ProgressBar}
 
 
 func _ready() -> void:
@@ -63,8 +65,12 @@ func _crear_filas_stats() -> void:
 		nombre.text = d["nombre"]
 		nombre.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		var valor := Label.new()
+		var delta := Label.new()
+		delta.custom_minimum_size = Vector2(56, 0)
+		delta.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 		cabecera.add_child(nombre)
 		cabecera.add_child(valor)
+		cabecera.add_child(delta)
 		var barra := ProgressBar.new()
 		barra.min_value = d["min"]
 		barra.max_value = d["max"]
@@ -73,7 +79,7 @@ func _crear_filas_stats() -> void:
 		fila.add_child(cabecera)
 		fila.add_child(barra)
 		lista_stats.add_child(fila)
-		filas_stats[id] = {"valor": valor, "barra": barra}
+		filas_stats[id] = {"valor": valor, "delta": delta, "barra": barra}
 
 
 func _refrescar() -> void:
@@ -84,7 +90,8 @@ func _refrescar() -> void:
 	_refrescar_stats()
 	_refrescar_cartas()
 	_refrescar_congreso()
-	label_noticias.text = _noticia_provisoria()
+	label_noticias.text = _texto_noticias()
+	label_estado.text = _texto_estado()
 
 
 func _refrescar_stats() -> void:
@@ -95,6 +102,18 @@ func _refrescar_stats() -> void:
 		fila["valor"].text = "%s %s" % [_formatear(v), d["unidad"]]
 		fila["barra"].value = v
 		fila["barra"].modulate = COLOR_NIVEL[GameState.nivel(id)]
+		_mostrar_variacion(fila["delta"], id, GameState.variacion.get(id, 0.0))
+
+
+## Muestra cuanto cambio la stat el ultimo mes: verde si mejoro, rojo si empeoro.
+func _mostrar_variacion(label: Label, id: String, dv: float) -> void:
+	if absf(dv) < 0.05:
+		label.text = "="
+		label.modulate = Color(1, 1, 1, 0.4)
+		return
+	label.text = "%+.1f" % dv
+	var mejora: bool = (dv > 0) == bool(GameState.def_stats[id]["mejor_alto"])
+	label.modulate = COLOR_NIVEL["estable"] if mejora else COLOR_NIVEL["crisis"]
 
 
 func _formatear(v: float) -> String:
@@ -182,18 +201,30 @@ func _refrescar_congreso() -> void:
 	label_totales.text = "A favor: %d/257 diputados · %d/72 senadores" % [favor_d, favor_s]
 
 
-func _noticia_provisoria() -> String:
+func _texto_noticias() -> String:
+	var lineas: Array[String] = []
 	var t := GameState.turno
-	var r: Dictionary = GameState.reglas.get("mandato", {})
-	if t == 1:
-		return "Asume el nuevo gobierno. Luna de miel con la opinión pública."
-	if t == int(r.get("elecciones_turno", 23)):
-		return "Elecciones legislativas de medio término este mes."
-	if t == int(r.get("asuncion_congreso_turno", 25)):
-		return "Asume la nueva composición del Congreso."
-	if t == GameState.turnos_totales:
-		return "Último mes de mandato."
-	return "Sin novedades (los eventos llegan en la Etapa 7)."
+	var r: Dictionary = GameState.reglas["mandato"]
+	if t == int(r["elecciones_turno"]):
+		lineas.append("Este mes hay elecciones legislativas de medio término.")
+	elif t == int(r["asuncion_congreso_turno"]):
+		lineas.append("Asume la nueva composición del Congreso.")
+	elif t == GameState.turnos_totales and not GameState.terminado:
+		lineas.append("Último mes de mandato.")
+	for n in GameState.noticias:
+		lineas.append(n)
+	return "• " + "\n• ".join(lineas)
+
+
+func _texto_estado() -> String:
+	var em := 0.0
+	for x in GameState.emision:
+		em += x
+	var partes: Array[String] = ["Fase: %s" % GameState.NOMBRE_FASE[GameState.fase]]
+	if GameState.luna_de_miel > 0:
+		partes.append("Luna de miel: %d meses" % int(GameState.luna_de_miel))
+	partes.append("Emisión últimos %d meses: $%.1f" % [GameState.emision.size(), em])
+	return "   ·   ".join(partes)
 
 
 func _on_finalizar() -> void:
@@ -201,6 +232,11 @@ func _on_finalizar() -> void:
 
 
 func _on_mandato_terminado() -> void:
+	var lineas: Array[String] = ["Nota provisoria: %.1f / 10" % GameState.nota(), ""]
+	for id in GameState.stats_visibles():
+		var d: Dictionary = GameState.def_stats[id]
+		lineas.append("%s: %s %s" % [d["nombre"], _formatear(GameState.stats[id]), d["unidad"]])
+	label_detalle_fin.text = "\n".join(lineas)
 	pantalla_fin.visible = true
 	boton_finalizar.disabled = true
 
