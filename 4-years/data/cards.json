@@ -1,0 +1,638 @@
+{
+ "_doc": "Cartas de prueba (sin arte). efecto = {stat, valor, demora, duracion}. duracion 0 = una vez; N>0 = cada turno durante N turnos; -1 = cada turno mientras la ley este vigente. 'queda_vigente' false = medida puntual, reutilizable tras 'enfriamiento' turnos. costo_dinero se paga al aprobarse. 'dinero' recurrente modifica el resultado fiscal mensual. stat especial 'emision': cuenta como emision monetaria del turno (alimenta la inflacion).",
+ "cartas": [
+  {
+   "id": "subir_iva",
+   "nombre": "Subir el IVA",
+   "categoria": "economia",
+   "tipo": "nueva",
+   "mayoria": "simple",
+   "decretable": false,
+   "ideologia": 0,
+   "costo_dinero": 0,
+   "queda_vigente": true,
+   "descripcion": "Dos puntos más de IVA. Recauda mucho y lo paga todo el mundo.",
+   "efectos": [
+    {
+     "stat": "dinero",
+     "valor": 1.2,
+     "demora": 1,
+     "duracion": -1
+    },
+    {
+     "stat": "popularidad",
+     "valor": -6,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "pobreza",
+     "valor": 1.5,
+     "demora": 1,
+     "duracion": 0
+    },
+    {
+     "stat": "inflacion",
+     "valor": 0.4,
+     "demora": 0,
+     "duracion": 0
+    }
+   ]
+  },
+  {
+   "id": "recorte_gasto",
+   "nombre": "Recorte del gasto público",
+   "categoria": "economia",
+   "tipo": "nueva",
+   "mayoria": "simple",
+   "decretable": true,
+   "ideologia": 60,
+   "costo_dinero": 0,
+   "queda_vigente": true,
+   "descripcion": "Motosierra a ministerios y programas. Equilibra, pero duele.",
+   "efectos": [
+    {
+     "stat": "dinero",
+     "valor": 1.0,
+     "demora": 0,
+     "duracion": -1
+    },
+    {
+     "stat": "popularidad",
+     "valor": -5,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "desempleo",
+     "valor": 1.2,
+     "demora": 2,
+     "duracion": 0
+    },
+    {
+     "stat": "salud",
+     "valor": -0.25,
+     "demora": 2,
+     "duracion": -1
+    },
+    {
+     "stat": "educacion",
+     "valor": -0.25,
+     "demora": 2,
+     "duracion": -1
+    }
+   ]
+  },
+  {
+   "id": "quita_subsidios",
+   "nombre": "Quita de subsidios a la energía",
+   "categoria": "economia",
+   "tipo": "nueva",
+   "mayoria": "simple",
+   "decretable": true,
+   "ideologia": 50,
+   "costo_dinero": 0,
+   "queda_vigente": true,
+   "descripcion": "Las tarifas se acercan a su costo real. La boleta de luz llega con sorpresa.",
+   "efectos": [
+    {
+     "stat": "dinero",
+     "valor": 1.0,
+     "demora": 0,
+     "duracion": -1
+    },
+    {
+     "stat": "inflacion",
+     "valor": 1.5,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "popularidad",
+     "valor": -5,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "pobreza",
+     "valor": 1.5,
+     "demora": 1,
+     "duracion": 0
+    }
+   ]
+  },
+  {
+   "id": "adelantos_bcra",
+   "nombre": "Adelantos transitorios del BCRA",
+   "categoria": "economia",
+   "tipo": "nueva",
+   "mayoria": "simple",
+   "decretable": true,
+   "ideologia": -40,
+   "costo_dinero": 0,
+   "queda_vigente": false,
+   "enfriamiento": 8,
+   "descripcion": "El Central le presta al Tesoro. Cuenta como emisión: plata hoy, precios mañana.",
+   "efectos": [
+    {
+     "stat": "dinero",
+     "valor": 15,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "emision",
+     "valor": 15,
+     "demora": 0,
+     "duracion": 0
+    }
+   ]
+  },
+  {
+   "id": "fondo_reservas",
+   "nombre": "Fondo de obras con reservas",
+   "categoria": "infraestructura",
+   "tipo": "nueva",
+   "mayoria": "absoluta",
+   "decretable": true,
+   "ideologia": -20,
+   "costo_dinero": 0,
+   "queda_vigente": false,
+   "enfriamiento": 6,
+   "descripcion": "Se usan reservas del Central para financiar obra pública.",
+   "efectos": [
+    {
+     "stat": "reservas",
+     "valor": -6,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "dinero",
+     "valor": 16,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "popularidad",
+     "valor": -3,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "desempleo",
+     "valor": -1.0,
+     "demora": 2,
+     "duracion": 0
+    }
+   ]
+  },
+  {
+   "id": "acuerdo_precios",
+   "nombre": "Acuerdo de precios",
+   "categoria": "economia",
+   "tipo": "nueva",
+   "mayoria": "simple",
+   "decretable": true,
+   "ideologia": -50,
+   "costo_dinero": 0,
+   "queda_vigente": false,
+   "enfriamiento": 8,
+   "descripcion": "Congelamiento pactado con supermercados. Funciona... un tiempo.",
+   "efectos": [
+    {
+     "stat": "inflacion",
+     "valor": -1.5,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "popularidad",
+     "valor": 2,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "inflacion",
+     "valor": 1.8,
+     "demora": 5,
+     "duracion": 0
+    }
+   ]
+  },
+  {
+   "id": "baja_retenciones",
+   "nombre": "Baja de retenciones al campo",
+   "categoria": "economia",
+   "tipo": "nueva",
+   "mayoria": "simple",
+   "decretable": false,
+   "ideologia": 50,
+   "costo_dinero": 0,
+   "queda_vigente": true,
+   "descripcion": "Menos impuesto a la exportación: entran dólares, sale recaudación.",
+   "efectos": [
+    {
+     "stat": "dinero",
+     "valor": -0.8,
+     "demora": 0,
+     "duracion": -1
+    },
+    {
+     "stat": "reservas",
+     "valor": 0.5,
+     "demora": 1,
+     "duracion": -1
+    },
+    {
+     "stat": "desempleo",
+     "valor": -0.6,
+     "demora": 3,
+     "duracion": 0
+    },
+    {
+     "stat": "popularidad",
+     "valor": -1,
+     "demora": 0,
+     "duracion": 0
+    }
+   ]
+  },
+  {
+   "id": "construir_hospitales",
+   "nombre": "Construir hospitales",
+   "categoria": "salud",
+   "tipo": "nueva",
+   "mayoria": "simple",
+   "decretable": true,
+   "ideologia": -20,
+   "costo_dinero": 14,
+   "queda_vigente": true,
+   "descripcion": "Plan de hospitales regionales. Se inauguran en medio año.",
+   "efectos": [
+    {
+     "stat": "salud",
+     "valor": 12,
+     "demora": 6,
+     "duracion": 0
+    },
+    {
+     "stat": "desempleo",
+     "valor": -0.5,
+     "demora": 1,
+     "duracion": 0
+    },
+    {
+     "stat": "popularidad",
+     "valor": 3,
+     "demora": 6,
+     "duracion": 0
+    },
+    {
+     "stat": "dinero",
+     "valor": -0.3,
+     "demora": 6,
+     "duracion": -1
+    }
+   ]
+  },
+  {
+   "id": "plan_primer_empleo",
+   "nombre": "Plan Primer Empleo",
+   "categoria": "social",
+   "tipo": "nueva",
+   "mayoria": "simple",
+   "decretable": true,
+   "ideologia": -30,
+   "costo_dinero": 0,
+   "queda_vigente": true,
+   "descripcion": "El Estado paga parte del sueldo de los jóvenes contratados.",
+   "efectos": [
+    {
+     "stat": "dinero",
+     "valor": -0.9,
+     "demora": 0,
+     "duracion": -1
+    },
+    {
+     "stat": "desempleo",
+     "valor": -2,
+     "demora": 3,
+     "duracion": 0
+    },
+    {
+     "stat": "pobreza",
+     "valor": -1,
+     "demora": 4,
+     "duracion": 0
+    },
+    {
+     "stat": "popularidad",
+     "valor": 2,
+     "demora": 0,
+     "duracion": 0
+    }
+   ]
+  },
+  {
+   "id": "aumento_asignaciones",
+   "nombre": "Aumento de asignaciones por hijo",
+   "categoria": "social",
+   "tipo": "nueva",
+   "mayoria": "simple",
+   "decretable": true,
+   "ideologia": -60,
+   "costo_dinero": 0,
+   "queda_vigente": true,
+   "descripcion": "Refuerzo de las asignaciones familiares.",
+   "efectos": [
+    {
+     "stat": "dinero",
+     "valor": -1.0,
+     "demora": 0,
+     "duracion": -1
+    },
+    {
+     "stat": "pobreza",
+     "valor": -4,
+     "demora": 1,
+     "duracion": 0
+    },
+    {
+     "stat": "popularidad",
+     "valor": 4,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "inflacion",
+     "valor": 0.3,
+     "demora": 1,
+     "duracion": 0
+    }
+   ]
+  },
+  {
+   "id": "reforma_laboral",
+   "nombre": "Reforma laboral",
+   "categoria": "economia",
+   "tipo": "nueva",
+   "mayoria": "absoluta",
+   "decretable": true,
+   "ideologia": 70,
+   "costo_dinero": 0,
+   "queda_vigente": true,
+   "descripcion": "Flexibiliza contrataciones e indemnizaciones. La CGT ya prepara el paro.",
+   "efectos": [
+    {
+     "stat": "desempleo",
+     "valor": -2.5,
+     "demora": 6,
+     "duracion": 0
+    },
+    {
+     "stat": "popularidad",
+     "valor": -6,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "pobreza",
+     "valor": 1,
+     "demora": 1,
+     "duracion": 0
+    }
+   ]
+  },
+  {
+   "id": "codigo_penal",
+   "nombre": "Endurecer el Código Penal",
+   "categoria": "seguridad",
+   "tipo": "nueva",
+   "mayoria": "simple",
+   "decretable": false,
+   "ideologia": 40,
+   "costo_dinero": 0,
+   "queda_vigente": true,
+   "descripcion": "Penas más altas y baja de la edad de imputabilidad.",
+   "efectos": [
+    {
+     "stat": "seguridad",
+     "valor": 6,
+     "demora": 4,
+     "duracion": 0
+    },
+    {
+     "stat": "popularidad",
+     "valor": 3,
+     "demora": 0,
+     "duracion": 0
+    }
+   ]
+  },
+  {
+   "id": "mas_policias",
+   "nombre": "Plan de policía de proximidad",
+   "categoria": "seguridad",
+   "tipo": "nueva",
+   "mayoria": "simple",
+   "decretable": true,
+   "ideologia": 10,
+   "costo_dinero": 8,
+   "queda_vigente": true,
+   "descripcion": "Más efectivos en los barrios, patrullaje a pie.",
+   "efectos": [
+    {
+     "stat": "seguridad",
+     "valor": 9,
+     "demora": 3,
+     "duracion": 0
+    },
+    {
+     "stat": "desempleo",
+     "valor": -0.3,
+     "demora": 1,
+     "duracion": 0
+    },
+    {
+     "stat": "dinero",
+     "valor": -0.3,
+     "demora": 1,
+     "duracion": -1
+    }
+   ]
+  },
+  {
+   "id": "financiamiento_educativo",
+   "nombre": "Ley de financiamiento educativo",
+   "categoria": "educacion",
+   "tipo": "nueva",
+   "mayoria": "simple",
+   "decretable": true,
+   "ideologia": -30,
+   "costo_dinero": 0,
+   "queda_vigente": true,
+   "descripcion": "Piso de inversión educativa garantizado por ley.",
+   "efectos": [
+    {
+     "stat": "dinero",
+     "valor": -0.9,
+     "demora": 0,
+     "duracion": -1
+    },
+    {
+     "stat": "educacion",
+     "valor": 1.0,
+     "demora": 2,
+     "duracion": 12
+    },
+    {
+     "stat": "popularidad",
+     "valor": 2,
+     "demora": 0,
+     "duracion": 0
+    }
+   ]
+  },
+  {
+   "id": "ficha_limpia",
+   "nombre": "Ley de Transparencia y Ficha Limpia",
+   "categoria": "institucional",
+   "tipo": "nueva",
+   "mayoria": "absoluta",
+   "decretable": false,
+   "ideologia": 20,
+   "costo_dinero": 0,
+   "queda_vigente": true,
+   "descripcion": "Condenados no pueden ser candidatos; declaraciones juradas públicas.",
+   "efectos": [
+    {
+     "stat": "corrupcion",
+     "valor": -10,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "popularidad",
+     "valor": 3,
+     "demora": 0,
+     "duracion": 0
+    }
+   ]
+  },
+  {
+   "id": "acuerdo_fmi",
+   "nombre": "Acuerdo con el FMI",
+   "categoria": "economia",
+   "tipo": "nueva",
+   "mayoria": "simple",
+   "decretable": false,
+   "ideologia": 30,
+   "costo_dinero": 0,
+   "queda_vigente": true,
+   "descripcion": "Refinanciación con desembolso. Por la Ley 27.612 tiene que pasar por el Congreso.",
+   "efectos": [
+    {
+     "stat": "reservas",
+     "valor": 12,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "popularidad",
+     "valor": -4,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "dinero",
+     "valor": 0.6,
+     "demora": 1,
+     "duracion": -1
+    },
+    {
+     "stat": "desempleo",
+     "valor": 0.6,
+     "demora": 3,
+     "duracion": 0
+    }
+   ]
+  },
+  {
+   "id": "cepo",
+   "nombre": "Cepo cambiario",
+   "categoria": "economia",
+   "tipo": "nueva",
+   "mayoria": "simple",
+   "decretable": true,
+   "ideologia": -50,
+   "costo_dinero": 0,
+   "queda_vigente": true,
+   "descripcion": "Restricción a la compra de dólares. Las reservas dejan de irse... y aparece el blue.",
+   "efectos": [
+    {
+     "stat": "reservas",
+     "valor": 0.8,
+     "demora": 0,
+     "duracion": -1
+    },
+    {
+     "stat": "inflacion",
+     "valor": 0.8,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "desempleo",
+     "valor": 0.8,
+     "demora": 4,
+     "duracion": 0
+    },
+    {
+     "stat": "popularidad",
+     "valor": -2,
+     "demora": 0,
+     "duracion": 0
+    }
+   ]
+  },
+  {
+   "id": "impuesto_riqueza",
+   "nombre": "Impuesto a las grandes fortunas",
+   "categoria": "economia",
+   "tipo": "nueva",
+   "mayoria": "simple",
+   "decretable": false,
+   "ideologia": -60,
+   "costo_dinero": 0,
+   "queda_vigente": true,
+   "descripcion": "Un aporte de los patrimonios más altos. Recauda, pero algunos se mudan a Uruguay.",
+   "efectos": [
+    {
+     "stat": "dinero",
+     "valor": 1.1,
+     "demora": 1,
+     "duracion": -1
+    },
+    {
+     "stat": "popularidad",
+     "valor": 2,
+     "demora": 0,
+     "duracion": 0
+    },
+    {
+     "stat": "reservas",
+     "valor": -0.2,
+     "demora": 1,
+     "duracion": -1
+    },
+    {
+     "stat": "desempleo",
+     "valor": 0.4,
+     "demora": 3,
+     "duracion": 0
+    }
+   ]
+  }
+ ]
+}

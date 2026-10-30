@@ -1,0 +1,83 @@
+{
+ "_doc": "Bloques ficticios. ideologia: -100 estatista ... +100 liberal. relacion 0-100 (>=65 A favor, 35-64 Neutral, <35 En contra). relacion_base: hacia donde tiende sola. lealtad 0-1: cuanto resiste los cambios. oficialista: el bloque del presidente.",
+ "bloques": [
+  {
+   "id": "FO",
+   "nombre": "Frente Oficialista",
+   "color": "#3a7bd5",
+   "ideologia": 0,
+   "relacion": 85,
+   "relacion_base": 80,
+   "lealtad": 0.8,
+   "diputados": 92,
+   "senadores": 26,
+   "oficialista": true
+  },
+  {
+   "id": "MNP",
+   "nombre": "Movimiento Nacional Popular",
+   "color": "#5bc0eb",
+   "ideologia": -60,
+   "relacion": 28,
+   "relacion_base": 30,
+   "lealtad": 0.6,
+   "diputados": 78,
+   "senadores": 25
+  },
+  {
+   "id": "AR",
+   "nombre": "Alianza Republicana",
+   "color": "#f0a202",
+   "ideologia": 40,
+   "relacion": 52,
+   "relacion_base": 50,
+   "lealtad": 0.4,
+   "diputados": 45,
+   "senadores": 10
+  },
+  {
+   "id": "LT",
+   "nombre": "Libertad Total",
+   "color": "#8e44ad",
+   "ideologia": 85,
+   "relacion": 38,
+   "relacion_base": 40,
+   "lealtad": 0.5,
+   "diputados": 18,
+   "senadores": 3
+  },
+  {
+   "id": "FI",
+   "nombre": "Federales del Interior",
+   "color": "#27ae60",
+   "ideologia": -10,
+   "relacion": 55,
+   "relacion_base": 55,
+   "lealtad": 0.2,
+   "diputados": 14,
+   "senadores": 6
+  },
+  {
+   "id": "IUT",
+   "nombre": "Izquierda Unida de Trabajadores",
+   "color": "#c0392b",
+   "ideologia": -95,
+   "relacion": 15,
+   "relacion_base": 15,
+   "lealtad": 0.9,
+   "diputados": 5,
+   "senadores": 0
+  },
+  {
+   "id": "CCR",
+   "nombre": "Coalición Cívica Renovadora",
+   "color": "#e67e22",
+   "ideologia": 15,
+   "relacion": 52,
+   "relacion_base": 50,
+   "lealtad": 0.3,
+   "diputados": 5,
+   "senadores": 2
+  }
+ ]
+}

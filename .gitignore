@@ -1,0 +1,6 @@
+# Ejecutables (el editor de Godot vive en esta carpeta pero no se versiona)
+*.exe
+
+# Python
+__pycache__/
+*.pyc

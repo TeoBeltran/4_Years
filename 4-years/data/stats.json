@@ -1,0 +1,117 @@
+{
+ "_doc": "Estadisticas del pais. 'umbral' define Estable/Riesgo/Crisis. 'mejor_alto' = true si un valor alto es bueno. Rango = limites duros.",
+ "stats": {
+  "popularidad": {
+   "nombre": "Popularidad",
+   "unidad": "%",
+   "visible": true,
+   "inicial": 55,
+   "min": 0,
+   "max": 100,
+   "mejor_alto": true,
+   "riesgo": 40,
+   "crisis": 25
+  },
+  "dinero": {
+   "nombre": "Dinero del Estado",
+   "unidad": "$",
+   "visible": true,
+   "inicial": 30,
+   "min": 0,
+   "max": 200,
+   "mejor_alto": true,
+   "riesgo": 20,
+   "crisis": 5
+  },
+  "inflacion": {
+   "nombre": "Inflación",
+   "unidad": "% mensual",
+   "visible": true,
+   "inicial": 4.5,
+   "min": -1,
+   "max": 60,
+   "mejor_alto": false,
+   "riesgo": 3,
+   "crisis": 8
+  },
+  "educacion": {
+   "nombre": "Educación",
+   "unidad": "pts",
+   "visible": true,
+   "inicial": 50,
+   "min": 0,
+   "max": 100,
+   "mejor_alto": true,
+   "riesgo": 45,
+   "crisis": 30
+  },
+  "seguridad": {
+   "nombre": "Seguridad",
+   "unidad": "pts",
+   "visible": true,
+   "inicial": 45,
+   "min": 0,
+   "max": 100,
+   "mejor_alto": true,
+   "riesgo": 45,
+   "crisis": 30
+  },
+  "salud": {
+   "nombre": "Salud pública",
+   "unidad": "pts",
+   "visible": true,
+   "inicial": 50,
+   "min": 0,
+   "max": 100,
+   "mejor_alto": true,
+   "riesgo": 45,
+   "crisis": 30
+  },
+  "desempleo": {
+   "nombre": "Desempleo",
+   "unidad": "%",
+   "visible": true,
+   "inicial": 7.5,
+   "min": 2,
+   "max": 35,
+   "mejor_alto": false,
+   "riesgo": 10,
+   "crisis": 15
+  },
+  "pobreza": {
+   "nombre": "Pobreza",
+   "unidad": "%",
+   "visible": true,
+   "inicial": 40,
+   "min": 3,
+   "max": 80,
+   "mejor_alto": false,
+   "riesgo": 35,
+   "crisis": 50
+  },
+  "reservas": {
+   "nombre": "Reservas",
+   "unidad": "USD MM",
+   "visible": false,
+   "secundaria": true,
+   "inicial": 22,
+   "min": 0,
+   "max": 100,
+   "mejor_alto": true,
+   "riesgo": 15,
+   "crisis": 5
+  },
+  "corrupcion": {
+   "nombre": "Corrupción",
+   "unidad": "pts",
+   "visible": false,
+   "oculta": true,
+   "inicial": 30,
+   "min": 0,
+   "max": 100,
+   "mejor_alto": false,
+   "riesgo": 45,
+   "crisis": 65
+  }
+ }
+}

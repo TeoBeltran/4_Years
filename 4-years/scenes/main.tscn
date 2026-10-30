@@ -1,0 +1,259 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="Fondo" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.11, 0.12, 0.15, 1)
+
+[node name="Margen" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="Columnas" type="VBoxContainer" parent="Margen"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BarraSuperior" type="PanelContainer" parent="Margen/Columnas"]
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+
+[node name="Fila" type="HBoxContainer" parent="Margen/Columnas/BarraSuperior"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="LabelTurno" type="Label" parent="Margen/Columnas/BarraSuperior/Fila"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "TURNO 1 / 48"
+vertical_alignment = 1
+
+[node name="Espacio" type="Control" parent="Margen/Columnas/BarraSuperior/Fila"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LabelSemilla" type="Label" parent="Margen/Columnas/BarraSuperior/Fila"]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0.5)
+layout_mode = 2
+text = "Semilla: 0"
+vertical_alignment = 1
+
+[node name="LabelCapital" type="Label" parent="Margen/Columnas/BarraSuperior/Fila"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Capital político: 0"
+vertical_alignment = 1
+
+[node name="Cuerpo" type="HBoxContainer" parent="Margen/Columnas"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="PanelEstadisticas" type="PanelContainer" parent="Margen/Columnas/Cuerpo"]
+custom_minimum_size = Vector2(340, 0)
+layout_mode = 2
+
+[node name="Caja" type="VBoxContainer" parent="Margen/Columnas/Cuerpo/PanelEstadisticas"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Titulo" type="Label" parent="Margen/Columnas/Cuerpo/PanelEstadisticas/Caja"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "ESTADÍSTICAS"
+
+[node name="ListaStats" type="VBoxContainer" parent="Margen/Columnas/Cuerpo/PanelEstadisticas/Caja"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Centro" type="VBoxContainer" parent="Margen/Columnas/Cuerpo"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="PanelNoticias" type="PanelContainer" parent="Margen/Columnas/Cuerpo/Centro"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+
+[node name="Caja" type="VBoxContainer" parent="Margen/Columnas/Cuerpo/Centro/PanelNoticias"]
+layout_mode = 2
+
+[node name="Titulo" type="Label" parent="Margen/Columnas/Cuerpo/Centro/PanelNoticias/Caja"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "NOTICIAS"
+
+[node name="LabelNoticias" type="Label" parent="Margen/Columnas/Cuerpo/Centro/PanelNoticias/Caja"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Asume el nuevo gobierno."
+autowrap_mode = 3
+
+[node name="ZonaCartas" type="PanelContainer" parent="Margen/Columnas/Cuerpo/Centro"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Caja" type="VBoxContainer" parent="Margen/Columnas/Cuerpo/Centro/ZonaCartas"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Titulo" type="Label" parent="Margen/Columnas/Cuerpo/Centro/ZonaCartas/Caja"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "CARTAS DEL MES"
+
+[node name="Cartas" type="HBoxContainer" parent="Margen/Columnas/Cuerpo/Centro/ZonaCartas/Caja"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="PanelDerecho" type="VBoxContainer" parent="Margen/Columnas/Cuerpo"]
+custom_minimum_size = Vector2(380, 0)
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="PanelCongreso" type="PanelContainer" parent="Margen/Columnas/Cuerpo/PanelDerecho"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Caja" type="VBoxContainer" parent="Margen/Columnas/Cuerpo/PanelDerecho/PanelCongreso"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Titulo" type="Label" parent="Margen/Columnas/Cuerpo/PanelDerecho/PanelCongreso/Caja"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "CONGRESO"
+
+[node name="LabelTotales" type="Label" parent="Margen/Columnas/Cuerpo/PanelDerecho/PanelCongreso/Caja"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Diputados / Senado"
+
+[node name="ListaBloques" type="VBoxContainer" parent="Margen/Columnas/Cuerpo/PanelDerecho/PanelCongreso/Caja"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="PanelAcciones" type="PanelContainer" parent="Margen/Columnas/Cuerpo/PanelDerecho"]
+layout_mode = 2
+
+[node name="Caja" type="VBoxContainer" parent="Margen/Columnas/Cuerpo/PanelDerecho/PanelAcciones"]
+layout_mode = 2
+
+[node name="Titulo" type="Label" parent="Margen/Columnas/Cuerpo/PanelDerecho/PanelAcciones/Caja"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "ACCIONES POLÍTICAS"
+
+[node name="Botones" type="GridContainer" parent="Margen/Columnas/Cuerpo/PanelDerecho/PanelAcciones/Caja"]
+layout_mode = 2
+columns = 2
+
+[node name="BotonNegociar" type="Button" parent="Margen/Columnas/Cuerpo/PanelDerecho/PanelAcciones/Caja/Botones"]
+layout_mode = 2
+size_flags_horizontal = 3
+disabled = true
+text = "Negociar"
+
+[node name="BotonCoalicion" type="Button" parent="Margen/Columnas/Cuerpo/PanelDerecho/PanelAcciones/Caja/Botones"]
+layout_mode = 2
+size_flags_horizontal = 3
+disabled = true
+text = "Coalición"
+
+[node name="BotonPresionar" type="Button" parent="Margen/Columnas/Cuerpo/PanelDerecho/PanelAcciones/Caja/Botones"]
+layout_mode = 2
+size_flags_horizontal = 3
+disabled = true
+text = "Presionar"
+
+[node name="BotonConvencer" type="Button" parent="Margen/Columnas/Cuerpo/PanelDerecho/PanelAcciones/Caja/Botones"]
+layout_mode = 2
+size_flags_horizontal = 3
+disabled = true
+text = "Convencer"
+
+[node name="BarraInferior" type="HBoxContainer" parent="Margen/Columnas"]
+layout_mode = 2
+
+[node name="LabelEstado" type="Label" parent="Margen/Columnas/BarraInferior"]
+modulate = Color(1, 1, 1, 0.6)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Prototipo Etapa 2 — placeholders"
+vertical_alignment = 1
+
+[node name="BotonFinalizar" type="Button" parent="Margen/Columnas/BarraInferior"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 52)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Finalizar turno ▶"
+
+[node name="PantallaFin" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -260.0
+offset_top = -130.0
+offset_right = 260.0
+offset_bottom = 130.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Caja" type="VBoxContainer" parent="PantallaFin"]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="LabelFin" type="Label" parent="PantallaFin/Caja"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "FIN DEL MANDATO"
+horizontal_alignment = 1
+
+[node name="LabelDetalle" type="Label" parent="PantallaFin/Caja"]
+layout_mode = 2
+text = "Completaste los 48 meses. (Informe final provisorio)"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="BotonNuevo" type="Button" parent="PantallaFin/Caja"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "Nuevo mandato"

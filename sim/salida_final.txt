@@ -1,0 +1,16 @@
+pasar          derrota  11.2%  buen gob   0.0%  nota 3.39  max 5.69  hiper 0.0%  default 31.8%  popmin 30.6 popcrisis 28.1%  {'salida_anticipada': 112}
+   final: {'popularidad': 33.9, 'dinero': 0.0, 'inflacion': 5.3, 'educacion': 44.2, 'seguridad': 39.2, 'salud': 44.2, 'desempleo': 7.7, 'pobreza': 39.0, 'reservas': 6.8, 'corrupcion': 27.6}
+aleatoria      derrota   1.2%  buen gob  35.6%  nota 5.65  max 8.04  hiper 0.0%  default 5.8%  popmin 32.2 popcrisis 7.9%  {'salida_anticipada': 12}
+   final: {'popularidad': 41.5, 'dinero': 124.6, 'inflacion': 4.8, 'educacion': 46.2, 'seguridad': 52.1, 'salud': 46.2, 'desempleo': 4.3, 'pobreza': 35.4, 'reservas': 23.8, 'corrupcion': 17.9}
+mas_barata     derrota   0.1%  buen gob  39.2%  nota 5.76  max 8.21  hiper 0.0%  default 2.1%  popmin 33.0 popcrisis 5.7%  {'salida_anticipada': 1}
+   final: {'popularidad': 42.2, 'dinero': 157.7, 'inflacion': 4.8, 'educacion': 45.6, 'seguridad': 52.7, 'salud': 45.8, 'desempleo': 4.1, 'pobreza': 35.1, 'reservas': 23.6, 'corrupcion': 17.6}
+social         derrota   8.2%  buen gob   6.6%  nota 4.27  max 7.27  hiper 0.0%  default 55.5%  popmin 30.0 popcrisis 27.4%  {'salida_anticipada': 82}
+   final: {'popularidad': 35.4, 'dinero': 36.2, 'inflacion': 6.0, 'educacion': 54.5, 'seguridad': 39.2, 'salud': 54.5, 'desempleo': 6.0, 'pobreza': 38.1, 'reservas': 7.2, 'corrupcion': 27.6}
+liberal        derrota   0.0%  buen gob  18.9%  nota 5.45  max 7.95  hiper 0.0%  default 0.0%  popmin 33.2 popcrisis 2.5%  {}
+   final: {'popularidad': 40.5, 'dinero': 62.0, 'inflacion': 2.3, 'educacion': 32.8, 'seguridad': 52.5, 'salud': 32.7, 'desempleo': 7.1, 'pobreza': 34.2, 'reservas': 39.0, 'corrupcion': 17.6}
+popular        derrota   4.6%  buen gob  26.7%  nota 5.52  max 7.87  hiper 0.0%  default 3.7%  popmin 23.8 popcrisis 58.0%  {'salida_anticipada': 46}
+   final: {'popularidad': 38.4, 'dinero': 96.3, 'inflacion': 5.1, 'educacion': 48.4, 'seguridad': 52.3, 'salud': 48.4, 'desempleo': 4.3, 'pobreza': 37.0, 'reservas': 23.9, 'corrupcion': 17.7}
+dnu_siempre    derrota   2.3%  buen gob  14.6%  nota 5.05  max 7.39  hiper 0.0%  default 8.2%  popmin 28.1 popcrisis 25.2%  {'salida_anticipada': 23}
+   final: {'popularidad': 38.4, 'dinero': 91.9, 'inflacion': 4.6, 'educacion': 45.9, 'seguridad': 51.6, 'salud': 45.9, 'desempleo': 4.7, 'pobreza': 35.5, 'reservas': 27.9, 'corrupcion': 19.2}
+inteligente    derrota   0.0%  buen gob  28.0%  nota 5.5  max 7.33  hiper 0.0%  default 4.0%  popmin 35.0 popcrisis 6.0%  {}
+   final: {'popularidad': 44.5, 'dinero': 79.9, 'inflacion': 3.7, 'educacion': 48.7, 'seguridad': 52.5, 'salud': 48.7, 'desempleo': 5.0, 'pobreza': 33.9, 'reservas': 14.9, 'corrupcion': 17.6}
